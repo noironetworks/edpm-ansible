@@ -58,7 +58,6 @@ edpm_cisco_neutron_opflex_common_volumes:
     - "{{ edpm_cisco_neutron_opflex_agent_neutron_dir }}/etc/neutron/metadata_agent.ini:/etc/neutron/metadata_agent.ini:ro"
     - "/var/log/containers/neutron:/var/log/neutron"
     - "/var/log/containers/opflex:/var/log/opflex"
-    - "/var/run/openvswitch/:/var/run/openvswitch/:shared,z"
     - "/run/netns:/run/netns:shared"
     - "/lib/modules:/lib/modules:ro"
     - "/var/lib/opflex/files:/var/lib/opflex-agent-ovs:shared,z"
