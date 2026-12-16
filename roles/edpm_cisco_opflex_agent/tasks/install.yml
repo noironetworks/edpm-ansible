@@ -181,6 +181,12 @@
   when: infra_dhcp_file is changed or infra_interface is changed
   become: true
 
+- name: Enable network.service to bring up NM_CONTROLLED=no interfaces at boot
+  become: true
+  ansible.builtin.systemd:
+    name: network.service
+    enabled: true
+
 - name: setup br-fabric bridge
   ansible.builtin.command: "/bin/ovs-vsctl -- --may-exist add-br br-fabric"
   become: true

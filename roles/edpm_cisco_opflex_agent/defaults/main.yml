@@ -52,7 +52,6 @@ edpm_cisco_opflex_common_volumes:
     - "{{ edpm_cisco_opflex_agent_config_dir }}:/var/lib/kolla/config_files/src:ro"
     - "/var/log/containers/opflex:/var/log/opflex"
     - "/var/log/containers/neutron:/var/log/neutron"
-    - "/var/run/openvswitch/:/var/run/openvswitch/:shared,z"
     - "/run/netns:/run/netns:shared"
     - "/lib/modules:/lib/modules:ro"
     - "/var/lib/opflex/files:/var/lib/opflex-agent-ovs:shared,z"
